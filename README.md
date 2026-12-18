@@ -10,8 +10,6 @@ All experiments use a fixed random seed (`42`) and run imputation, standardizati
 .
 ├── analysis.py          # Feature engineering, statistical tests, 5x10 CV, SHAP, Figures 4-5
 ├── extra_tests.py       # Baselines, 28 pairwise Nadeau-Bengio t-tests, 1,000-permutation test
-├── make_figs1_2.py      # 2D enrollment and dropout plots from INEGI (2024a, 2024b)
-├── make_fig3.py         # Conceptual persistence diagram adapted from Orozco-Rodríguez (2022)
 ├── requirements.txt     # Pinned Python dependencies
 └── .gitignore           # Excludes local survey data, .venv, and generated outputs
 ```

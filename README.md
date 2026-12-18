@@ -32,13 +32,6 @@ Once obtained, place `data.csv` in the repository root or pass its path with `--
 
 ## Reproducing the results
 
-Generate the INEGI context figures and the conceptual diagram (no survey data required):
-
-```bash
-python make_figs1_2.py --out-dir outputs
-python make_fig3.py --out-dir outputs
-```
-
 Run the descriptive statistics, bivariate tests, 5x10 repeated stratified cross-validation, out-of-fold SHAP attributions, and Figures 4 and 5:
 
 ```bash
